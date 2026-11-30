@@ -1,4 +1,4 @@
-# AI use: written with Claude (Anthropic, Claude Opus 5.5, 2026).
+# Written with Claude (Anthropic, Claude Opus 5.5, 2026).
 # See README.md, "AI use".
 """All definitions and fixed values of RunComfy in one place.
 
