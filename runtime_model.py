@@ -1,4 +1,4 @@
-# AI use: generated with Claude (Anthropic, Claude Opus 5.5, 2026).
+# Written with Claude (Anthropic, Claude Opus 5.5, 2026).
 # See README.md, "AI use".
 """Predict how long a runner needs for a route, learned from their own past runs.
 
