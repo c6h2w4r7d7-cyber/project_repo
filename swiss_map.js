@@ -1,6 +1,7 @@
-// AI use: generated with ChatGPT (OpenAI, 2026); simplified and commented
-// with Claude (Anthropic, Claude Opus 5.5, 2026). See README.md, "AI use".
-//
+// Written with ChatGPT (OpenAI, 2026)
+// and comments refined with Claude (Anthropic, Claude Opus 5.5, 2026).
+// See README.md, "AI use".
+
 // The swisstopo map, drawn with the OpenLayers library (https://openlayers.org).
 // Python sends: start point, routes, which route to show.
 // The map sends back: the point the user clicked (as a new start candidate).
