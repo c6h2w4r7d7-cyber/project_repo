@@ -1,7 +1,5 @@
-# AI use: generated with ChatGPT (OpenAI, 2026). With Claude (Anthropic,
-# Claude Opus 5.5, 2026): find_routes() moved here from app.py, the loop checks
-# changed (one loop per direction, no dead-end detours), to_gpx() and
-# turns_around() written, and the file simplified and commented.
+# Written with ChatGPT (OpenAI, 2026)
+# and comments refined with Claude (Anthropic, Claude Opus 5.5, 2026).
 # See README.md, "AI use".
 """Find closed running loops and their elevation gain.
 
