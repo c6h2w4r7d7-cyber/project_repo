@@ -1,7 +1,6 @@
-# AI use: the original page was generated with ChatGPT (OpenAI, 2026).
-# Generated with Claude (Anthropic, Claude Opus 5.5, 2026): the page layout,
-# the sticky title, the location search, the running log (section 4), the time
-# estimate and the GPX download. Claude also restructured and commented the file.
+# Written with ChatGPT (OpenAI, 2026), 
+# Changes made with Gemini (Google, Gemini 2.5 Pro, 2026).
+# and comments refined with Claude (Anthropic, Claude Opus 5.5, 2026).
 # See README.md, "AI use".
 """RunComfy AI: find a comfortable running loop in Switzerland.
 
@@ -34,10 +33,7 @@ import scoring
 import settings
 from helpers import metric_text
 
-
-# ==========================================
 # 1. PAGE SETUP AND SESSION STATE
-# ==========================================
 
 # Browser tab title and icon; "wide" uses the full width of the window.
 st.set_page_config(page_title="RunComfy AI", page_icon="🏃", layout="wide")
@@ -99,10 +95,7 @@ def use_search_result(location, label):
 route_tab, log_tab = st.tabs(["🗺️ Find a route", "⏱️ My running log"])
 input_col, map_col = route_tab.columns([2, 3], gap="large")
 
-
-# ==========================================
 # 2. YOUR RUN: STARTING POINT AND PREFERENCES
-# ==========================================
 
 with input_col:
     st.subheader("📍 Start")
@@ -180,10 +173,7 @@ with input_col:
         help="Optional. 0 means no limit. Routes that take longer get a warning.",
     )
 
-
-# ==========================================
 # 3. FIND ROUTES
-# ==========================================
 
 # st.button is True only in the rerun right after the click.
 with input_col:
@@ -229,11 +219,7 @@ with input_col:
             except Exception as error:
                 st.error(f"An error occurred: {error}")  # show it instead of crashing
 
-
-# ==========================================
 # 4. YOUR RUNNING LOG (MACHINE LEARNING)
-# ==========================================
-# Generated with Claude (Anthropic, Claude Opus 5.5, 2026).
 
 with log_tab:
     st.caption(
@@ -339,10 +325,7 @@ with log_tab:
                     height=300,
                 )
 
-
-# ==========================================
 # 5. MAP
-# ==========================================
 
 # Register the map: an HTML box, its size (CSS) and its code (swiss_map.js).
 swiss_map = st.components.v2.component(
@@ -410,10 +393,7 @@ with map_col:
             except (requests.RequestException, ValueError) as error:
                 st.error(f"Location check failed: {error}")
 
-
-# ==========================================
 # 6. RESULTS
-# ==========================================
 
 # Shown in every rerun as long as routes are saved (section 3).
 if st.session_state.routes:
