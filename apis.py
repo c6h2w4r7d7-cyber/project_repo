@@ -1,5 +1,6 @@
-# AI use: generated with ChatGPT (OpenAI, 2026); moved here and commented
-# with Claude (Anthropic, Claude Opus 5.5, 2026). See README.md, "AI use".
+# Written with help from ChatGPT (OpenAi, 2026)
+# and comments refined with Claude (Anthropic, Claude Opus 5.5, 2026).
+# See README.md, "AI use".
 """Data from external APIs: Swiss location search, weather and air quality.
 
 (Route finding and elevation are in routing.py.)
