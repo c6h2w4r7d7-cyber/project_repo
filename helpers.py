@@ -1,5 +1,6 @@
-# AI use: generated with ChatGPT (OpenAI, 2026); moved here and commented
-# with Claude (Anthropic, Claude Opus 5.5, 2026). See README.md, "AI use".
+# Written with ChatGPT (OpenAI, 2026)
+# and comments refined with Claude (Anthropic, Claude Opus 5.5, 2026).
+# See README.md, "AI use".
 """Small helpers used in several files."""
 
 import math
