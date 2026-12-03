@@ -80,6 +80,6 @@ We used generative AI to write code (course rules: slides 9–10 of the project 
 
 AI used only as an aid (ideas, explanations, debugging) is listed in the list of aids in our contribution matrix.
 
-## authors
+## Authors
 
 Manuel Altmann, Christian Britschgi, Nico Schiefer, Julian Spirig and Armon Strimer from University of St.Gallen (HSG)
