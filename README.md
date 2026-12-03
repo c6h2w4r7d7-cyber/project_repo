@@ -78,6 +78,8 @@ We used generative AI to write code (course rules: slides 9–10 of the project 
 | `runtime_model.py` | Claude (Claude Opus 5.5) | |
 | `swiss_map.js` | ChatGPT | Claude: simplified, comments |
 
-The simple location search in `app.py` replaces ChatGPT's JavaScript search box.
+AI used only as an aid (ideas, explanations, debugging) is listed in the list of aids in our contribution matrix.
 
-AI used only as an aid (ideas, explanations, debugging) is listed in the list of aids in our video.
+## authors
+
+Manuel Altmann, Christian Britschgi, Nico Schiefer, Julian Spirig and Armon Strimer from University of St.Gallen (HSG)
