@@ -1,5 +1,3 @@
-# Written with ChatGPT (OpenAI, 2026)
-# and comments refined with Claude (Anthropic, Claude Opus 5.5, 2026).
 # See README.md, "AI use".
 """Find closed running loops and their elevation gain.
 

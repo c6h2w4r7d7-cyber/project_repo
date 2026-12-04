@@ -1,5 +1,3 @@
-# Written with help from ChatGPT (OpenAi, 2026)
-# and comments refined with Claude (Anthropic, Claude Opus 5.5, 2026).
 # See README.md, "AI use".
 """Data from external APIs: Swiss location search, weather and air quality.
 
